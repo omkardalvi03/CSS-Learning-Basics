@@ -1,0 +1,65 @@
+*{
+    background-image: url(3.jpg);
+    background-size: cover;
+}
+div{
+    display: inline-block;
+    border: 2px solid orange;
+}
+
+#box1{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    position: static;
+    top: 10px;
+    left: 20px;
+    background-image: url("1.jpg");
+    background-size: cover;
+}
+#box2{
+    height: 200px;
+    width: 200px;
+    background-color: red; 
+    position: relative; 
+    top: 10px;
+    left: 20px;  
+    background-image: url("2.jpg");
+    background-size: cover;
+}
+
+#box3{
+    height: 200px;
+    width: 200px;
+    background-color: yellow;  
+    position: absolute;
+    top: 10px;
+    left: 500px;  
+    z-index: 1;
+    background-image: url("3.jpg");
+    background-size: cover;
+}
+
+#box4{
+    height: 200px;
+    width: 200px;
+    background-color: pink;    
+    position: fixed;
+    top: 10px;
+    left: 700px;
+    background-image: url("1.jpg");
+    background-size: cover;
+}
+
+#box5{
+    height: 200px;
+    width: 200px;
+    background-color: grey;    
+    position: sticky;
+    top: 10px;
+    left: 10px;
+    background-image: url("2.jpg");
+    background-size: cover;
+}
+
+
