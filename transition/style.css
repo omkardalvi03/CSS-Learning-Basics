@@ -7,16 +7,18 @@
     position: absolute;
     top: 100px;
     left: 100px;
-    transition: all 2s ease-in 1s ;
+    transition: all 2s ease-in 1s;
  }
-  div:hover{
+
+  div:hover {
     background-color: green;
     font-size: 20px;
     /* transform: translatex(200px); */
-    /* transform: scale(2,2);
-    transform: rotate(90deg); */
+    transform: scale(2,2);
+    /* transform: rotate(90deg); */
     transform: skew(30deg);
   }
-  div:active{
+
+  div:active {
     background-color: blue;
   }

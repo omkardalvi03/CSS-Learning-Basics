@@ -1,0 +1,41 @@
+body {
+  background-color: #ffffff; 
+}
+
+.navbar {
+  background-color: #f8f9fa; /* Modern light gray */
+  display: flex;
+  justify-content: space-evenly;
+  padding: 15px 0;
+  border-bottom: 1px solid #e9ecef; /* Subtle bottom separator line */
+}
+
+
+a {
+  text-decoration: none;
+  color: #212529; /* Deep charcoal black */
+  font-weight: 500;
+}
+
+
+li{
+    list-style-type: none;
+}
+
+.outer {
+  height: 500px;
+  width: 500px;
+  background-color: #343a40; /* Sleek dark slate gray */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  border-radius: 12px; /* Smooths out the box corners */
+}
+
+.inner {
+  height: 100px;
+  width: 100px;
+  background-color: #007bff; /* Vibrant electric blue */
+  border-radius: 8px;
+}

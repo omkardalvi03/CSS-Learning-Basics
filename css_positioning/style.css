@@ -1,9 +1,11 @@
-*{
-    background-image: url(3.jpg);
-    background-size: cover;
+body {
+  background-image: url("3.jpg");
+  background-size: cover;
+  background-attachment: fixed;
 }
+
 div{
-    display: inline-block;
+    display: "position";
     border: 2px solid orange;
 }
 
@@ -61,5 +63,3 @@ div{
     background-image: url("2.jpg");
     background-size: cover;
 }
-
-

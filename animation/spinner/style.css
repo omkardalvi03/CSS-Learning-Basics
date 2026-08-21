@@ -4,7 +4,7 @@ div{
     border-radius: 50%;
     border: 20px solid red;
     border-bottom: 20px solid black;
-   animation: spinanimate 3s ease-in 0s infinite normal;
+    animation: spinanimate 3s linear 0s infinite normal;
 }
 
 @keyframes spinanimate{

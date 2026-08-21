@@ -4,12 +4,12 @@ body{
 div{
     height: 100px;
     width: 100px;
-    display: inline-block;
     border: 2px solid black;
 }
 #container{
     height: 200px;
     width: 800px;
+    margin: 0 auto; /* Centers the large black container */
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;

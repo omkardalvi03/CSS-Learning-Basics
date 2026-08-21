@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Practice Dashboard</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #fbfafc; margin: 0; padding: 30px 15px; color: #1e293b; }
+    .container { max-width: 780px; margin: 0 auto; background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); }
+    h1 { text-align: center; color: #0f172a; margin-top: 0; margin-bottom: 5px; font-size: 24px; }
+    p.subtitle { text-align: center; color: #64748b; margin-bottom: 25px; font-size: 14px; margin-top: 0; }
+    
+    /* Compact Grid Layout */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    
+    /* Dashboard Item Cards */
+    .card { background: #fdfdfd; padding: 12px; border-radius: 8px; border: 1px solid #e2e8f0; text-align: center; text-decoration: none; display: flex; flex-direction: column; transition: all 0.2s ease; }
+    .card:hover { background: #f1f5f9; border-color: #cbd5e1; transform: translateY(-2px); }
+    .card h3 { margin: 0 0 4px 0; color: #0f172a; font-size: 15px; }
+    .card p { color: #64748b; font-size: 12px; margin: 0; line-height: 1.4; }
+    .card-icon { font-size: 18px; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>CSS Practice Dashboard 🎨</h1>
+    <p class="subtitle">Click any box below to launch my live CSS layouts:</p>
+
+    <div class="grid">
+
+      <!-- Card 1: Box Glide (Nested inside animation folder) -->
+      <a href="animation/box_glide/index.html" class="card">
+        <div class="card-icon">📦</div>
+        <h3>box_glide</h3>
+        <p>Smooth direction alternating transitions.</p>
+      </a>
+
+      <!-- Card 2: Spinner (Nested inside animation folder) -->
+      <a href="animation/spinner/index.html" class="card">
+        <div class="card-icon">🌀</div>
+        <h3>spinner</h3>
+        <p>Border radius manipulation & loading rotation profiles.</p>
+      </a>
+
+      <!-- Card 3: CSS Positioning -->
+      <a href="css_positioning/index.html" class="card">
+        <div class="card-icon">📌</div>
+        <h3>css_positioning</h3>
+        <p>Static, relative, absolute, fixed, and sticky coordinate flows.</p>
+      </a>
+
+      <!-- Card 4: CSS Units -->
+      <a href="css_units/index.html" class="card">
+        <div class="card-icon">📏</div>
+        <h3>css_units</h3>
+        <p>Comparing absolute px values with relative %, em, rem scales.</p>
+      </a>
+
+      <!-- Card 5: Flexbox Playground (Nested inside flexbox folder) -->
+      <a href="flexbox/flexbox_playground/index.html" class="card">
+        <div class="card-icon">🧱</div>
+        <h3>flexbox_playground</h3>
+        <p>Content matrix structures and multi-axis alignment loops.</p>
+      </a>
+
+      <!-- Card 6: Navbar & Center (Nested inside flexbox folder) -->
+      <a href="flexbox/navbar_and_center/index.html" class="card">
+        <div class="card-icon">🧭</div>
+        <h3>navbar_and_center</h3>
+        <p>Using display flex configurations to align structural components.</p>
+      </a>
+
+      <!-- Card 7: Responsive -->
+      <a href="responsive/index.html" class="card">
+        <div class="card-icon">📱</div>
+        <h3>responsive</h3>
+        <p>Implementing targeted @media queries for device viewports.</p>
+      </a>
+
+      <!-- Card 8: Transition -->
+      <a href="transition/index.html" class="card">
+        <div class="card-icon">✨</div>
+        <h3>transition</h3>
+        <p>Configuring element morph vectors using interactive hover states.</p>
+      </a>
+
+    </div>
+  </div>
+
+</body>
+</html>
